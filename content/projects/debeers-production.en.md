@@ -1,5 +1,5 @@
 ---
-title: "Mahogany & brass installation for DeBeers"
+title: "Mahogany & brass installation for Shifron Mercury Studio & De Beers"
 location: "Frieze masters, London"
 year: "2026"
 service: "Design & Fabrication"
